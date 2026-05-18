@@ -48,5 +48,9 @@ htmlcov/
 stellar/keys/
 *.pem
 
+# Rust / Soroban
+contracts/batch_registry/target/
+*.wasm
+
 # Documentation
 docs/
